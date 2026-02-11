@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.h2.db
+*.db
+
+package-lock.json
+
+*.md
+uv.lock
+frontend/node_modules/
+.idea
+.vscode
